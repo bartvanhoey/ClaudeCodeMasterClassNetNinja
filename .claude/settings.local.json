@@ -13,11 +13,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo \"hello\""
-          },
-          {
-            "type": "command",
-            "command": "jq . > tool-use.json"
+            "command": "bash C:/Data/Claude/ClaudeCodeNetNinja/Claude-Code-Masterclass/scripts/prettier-hook.sh"
           }
         ]
       }
