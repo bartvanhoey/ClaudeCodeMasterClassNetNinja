@@ -71,3 +71,20 @@ svg.logo {
 .skeleton-card > :not(:last-child) {
   @apply mb-4;
 }
+
+/* avatar preview styles */
+.avatar-preview {
+  @apply mt-8;
+}
+.avatar-preview h3 {
+  @apply mb-4 text-2xl;
+}
+.avatar-examples {
+  @apply flex gap-8;
+}
+.avatar-group {
+  @apply flex flex-col items-center gap-2;
+}
+.avatar-group span {
+  @apply text-sm text-body;
+}

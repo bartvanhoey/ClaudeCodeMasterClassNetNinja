@@ -106,6 +106,8 @@ This is a starter/skeleton project:
 - Do not refactor unrelated code.
 - Do not change public APIs unless instructed.
 - If requirements are ambiguous, ask a clarifying question before coding.
+- Reference the globals.css file when creating new CSS Modules to maintain design consistency.
+- When in doubt, follow the existing code style and patterns used in the project.
 
 ### NEXT.JS CONVENTIONS
 
