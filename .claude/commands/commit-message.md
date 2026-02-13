@@ -1,3 +1,5 @@
+# Commit Message Creator
+
 ---
 description: Create a commit message by analyzing git diffs
 allowed-tools: Bash(git status:*), Bash(git diff --staged), Bash(git commit:*)
@@ -10,12 +12,13 @@ git status
 git diff --staged
 ```
 
-## Your task:
+## Your task
 
 Analyze above staged git changes and create a commit message. Use present tense and explain "why" something has changed, not just "what" has changed.
 
-## Commit types with emojis:
-Only use the following emojis: 
+## Commit types with emojis
+
+Only use the following emojis:
 
 - ✨ `feat:` - New feature
 - 🐛 `fix:` - Bug fix
@@ -25,19 +28,19 @@ Only use the following emojis:
 - ✅ `test:` - Tests
 - ⚡ `perf:` - Performance
 
-## Format:
+## Format
 
 Use the following format for making the commit message:
 
-```
+```bash
 <emoji> <type>: <concise_description>
 <optional_body_explaining_why>
 ```
 
-## Output:
+## Output
 
 1. Show summary of changes currently staged
 2. Propose commit message with appropriate emoji
 3. Ask for confirmation before committing
 
-DO NOT auto-commit - wait for user approval, and only commit if the user says so.
+DO NOT auto-commit - wait for user approval, and only commit if the user says so
